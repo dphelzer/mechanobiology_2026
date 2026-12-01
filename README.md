@@ -129,7 +129,7 @@ Kannan P, Helzer D, Mokhonova EI, Marcotte GR, Fleser TS, Afsharinia MH, Reynold
 
 ## License
 
-[e.g., MIT — see `LICENSE`]
+This code is released under the MIT License — see [LICENSE](LICENSE).
 
 ## Contact
 
